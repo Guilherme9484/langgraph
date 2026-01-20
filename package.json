@@ -1,0 +1,11 @@
+{
+  "type": "module",
+  "scripts": {
+    "agent": "node index.mjs"
+  },
+  "dependencies": {
+    "@langchain/openai": "^1.2.2",
+    "langchain": "^1.2.10",
+    "zod": "^4.3.5"
+  }
+}
