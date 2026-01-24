@@ -31,3 +31,21 @@ def get_retriever_system_prompt() -> str:
     if not isinstance(prompt, str) or not prompt.strip():
         raise RuntimeError("Prompt do retriever nao encontrado")
     return prompt
+
+
+def get_vall_draft_system_prompt() -> str:
+    data = load_prompts()
+    vall = data.get("vall") or {}
+    prompt = vall.get("draft_system")
+    if not isinstance(prompt, str) or not prompt.strip():
+        raise RuntimeError("Prompt do Vall (draft_system) nao encontrado")
+    return prompt
+
+
+def get_vall_orchestrator_system_prompt() -> str:
+    data = load_prompts()
+    vall = data.get("vall") or {}
+    prompt = vall.get("orchestrator_system")
+    if not isinstance(prompt, str) or not prompt.strip():
+        raise RuntimeError("Prompt do Vall (orchestrator_system) nao encontrado")
+    return prompt
